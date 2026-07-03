@@ -40,6 +40,7 @@ RUN apk update \
     perl-dbd-mysql \ 
     perl-dbi musl \ 
     perl-dbd-sqlite \
+    perl-cpan-sqlite \
     perl-net-cidr-lite \
     make \
     musl-dev \    

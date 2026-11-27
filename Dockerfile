@@ -19,13 +19,16 @@ RUN apk update \
     musl-dev \
     ncurses-dev \
     perl-app-cpanminus \
-    perl-dev \
     nano \
     netcat-openbsd \
     perl-db_file \ 
+    perl-ev \
     perl-dev \
     perl-digest-sha1 \
     perl-io-socket-ssl \
+    perl-io-socket-inet6 \
+    perl-io-tty \
+    perl-archive-zip \
     perl-net-telnet \ 
     perl-timedate \
     perl-yaml-libyaml \
@@ -41,6 +44,13 @@ RUN apk update \
     perl-dbi musl \ 
     perl-dbd-sqlite \
     perl-net-cidr-lite \
+    perl-json-xs \
+    perl-html-parser \
+    perl-libwww \
+    perl-mailtools \
+    perl-authen-sasl \
+    perl-net-smtp-ssl \
+    perl-email-sender \
     make \
     musl-dev \    
     ncurses-dev \
@@ -49,6 +59,7 @@ RUN apk update \
     wget \
     openssl \
     && cpanm --no-wget Data::Structure::Util \
+    && cpanm --no-wget Data::Dumper::Simple \
     && adduser -D -u ${SPIDER_UID} -h ${SPIDER_INSTALL_DIR} ${SPIDER_USERNAME} \
     && git config --global --add safe.directory ${SPIDER_INSTALL_DIR} \
     && git clone -b ${SPIDER_VERSION} ${SPIDER_GIT_REPOSITORY} ${SPIDER_INSTALL_DIR} \

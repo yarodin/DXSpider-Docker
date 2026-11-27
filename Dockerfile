@@ -76,7 +76,8 @@ RUN apk update \
     perl-app-cpanminus \
     perl-dev \
     wget \
-    && rm -rf /var/cache/apk/*
+    && rm -rf /var/cache/apk/* \
+    && rm -rf /root/.cpanm
 
 
 # Copy connection node files - cleanup

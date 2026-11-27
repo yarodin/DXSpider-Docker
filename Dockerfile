@@ -1,5 +1,9 @@
 FROM alpine:latest
 
+ENV LANG=C.UTF-8
+ENV LC_ALL=C.UTF-8
+ENV LC_CTYPE=C.UTF-8
+
 ARG SPIDER_GIT_REPOSITORY=git://scm.dxspider.org/spider
 
 # SPIDER_VERSION can be "mojo" or "master"

@@ -50,7 +50,6 @@ RUN apk update \
     perl-mailtools \
     perl-authen-sasl \
     perl-net-smtp-ssl \
-    perl-email-sender@testing \
     make \
     musl-dev \    
     ncurses-dev \
@@ -60,6 +59,7 @@ RUN apk update \
     openssl \
     && cpanm --no-wget Data::Structure::Util \
     && cpanm --no-wget Data::Dumper::Simple \
+    && cpanm --no-wget Email::Sender \
     && adduser -D -u ${SPIDER_UID} -h ${SPIDER_INSTALL_DIR} ${SPIDER_USERNAME} \
     && git config --global --add safe.directory ${SPIDER_INSTALL_DIR} \
     && git clone -b ${SPIDER_VERSION} ${SPIDER_GIT_REPOSITORY} ${SPIDER_INSTALL_DIR} \

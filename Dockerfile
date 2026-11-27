@@ -50,7 +50,7 @@ RUN apk update \
     perl-mailtools \
     perl-authen-sasl \
     perl-net-smtp-ssl \
-    perl-email-sender \
+    perl-email-sender@testing \
     make \
     musl-dev \    
     ncurses-dev \

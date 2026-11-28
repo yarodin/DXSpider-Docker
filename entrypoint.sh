@@ -77,15 +77,15 @@ cd ${SPIDER_INSTALL_DIR}/dxweb && \
 ./start.pl &
 
 #Start dxweb admin
-Export DXS_HOST=127.0.0.1
-Export DXS_PORT=27754
-Export DXWEB_HOST=0.0.0.0
-Export DXWEB_PORT=7481
-Export DXWEB_CLIENT_PORT=7480
-Export DXWEB_CLIENT_SCHEME=http
-Export DXWEB_CLIENT_HOST=127.0.0.1
-Export DXWEB_SCHEME=http
-Export MOJO_REVERSE_PROXY=1
+export DXS_HOST=127.0.0.1
+export DXS_PORT=27754
+export DXWEB_HOST=0.0.0.0
+export DXWEB_PORT=7481
+export DXWEB_CLIENT_PORT=7480
+export DXWEB_CLIENT_SCHEME=http
+export DXWEB_CLIENT_HOST=127.0.0.1
+export DXWEB_SCHEME=http
+export MOJO_REVERSE_PROXY=1
 cd ${SPIDER_INSTALL_DIR}/dxweb-admin && \
 ./admin.pl &
 

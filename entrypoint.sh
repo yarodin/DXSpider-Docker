@@ -69,7 +69,7 @@ if [ -z "${CLUSTER_UPDATE}" ]; then ./create_sysop.pl ;fi && \
 #Start dxweb
 DXS_HOST=127.0.0.1
 DXS_PORT=27754
-HTTP_HOST=127.0.0.1
+HTTP_HOST=0.0.0.0
 HTTP_PORT=7480
 DXWEB_SCHEME=http
 MOJO_REVERSE_PROXY=1

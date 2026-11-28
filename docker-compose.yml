@@ -52,7 +52,7 @@ services:
     expose:
       - ${CLUSTER_PORT}
       - 7480
-      - 7781
+      - 7481
     logging:
       driver: "json-file"
       options:

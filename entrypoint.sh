@@ -40,15 +40,7 @@ sed -e "s/\(\$mycall[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_CALLSIGN}\";/" 
     -e "s/\(\$mybbsaddr[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_SYSOP_BBS_ADDRESS}\";/" \
     -e "s/\(\#\$dsn[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_DSN}\";/" \
     -e "s/\(\#\$dbuser[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_DBUSER}\";/" \
-    -e "s/\(\#\$dbpass[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_DBPASS}\";/" \
-  #  -e "s/\(\$reg\_enable[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_ENABLE}\";/" \
-  #  -e "s/\(\$reg_email_enable[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_ENABLE}\";/" \
-  #  -e "s/\(\$reg_email_smtp[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_SMTP}\";/" \
-  #  -e "s/\(\$reg_email_port[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_PORT}\";/" \
-  #  -e "s/\(\$reg_email_user[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_USER}\";/" \
-  #  -e "s/\(\$reg_email_pass[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_PASS}\";/" \
-  #  -e "s/\(\$reg_email_from[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_FROM}\";/" \
-  #  -e "s/\(\$reg_email_admin[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_ADMIN}\";/" \        
+    -e "s/\(\#\$dbpass[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_DBPASS}\";/" \      
    < ${SPIDER_INSTALL_DIR}/perl/DXVars.pm.issue > ${SPIDER_INSTALL_DIR}/local/DXVars.pm
 
 # $root => SPIDER_INSTALL_DIR
@@ -61,9 +53,6 @@ sed -i "/^#\$dsn/s/^#*//g" ${SPIDER_INSTALL_DIR}/local/DXVars.pm
 sed -i "/^#\$dbuser/s/^#*//g" ${SPIDER_INSTALL_DIR}/local/DXVars.pm
 sed -i "/^#\$dbpass/s/^#*//g" ${SPIDER_INSTALL_DIR}/local/DXVars.pm
 sed -i "/^#\$Internet::contest_host/s/'//g" ${SPIDER_INSTALL_DIR}/local/DXVars.pm
-
-sed -i "/^#\s*\$reqreg/s/^#\s*//g" ${SPIDER_INSTALL_DIR}/local/DXVars.pm
-sed -i "/^#\s*\$passwdreq/s/^#\s*//g" ${SPIDER_INSTALL_DIR}/local/DXVars.pm
 
 # clean stale lock file
 [ -f ${SPIDER_INSTALL_DIR}/local/cluster.lck ] && rm -f ${SPIDER_INSTALL_DIR}/local/cluster.lck

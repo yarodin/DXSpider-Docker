@@ -49,6 +49,7 @@ services:
       - /srv/docker/dxspider/msg:/spider/msg:rw  
     ports:
       - 0.0.0.0:${CLUSTER_PORT}:${CLUSTER_PORT}
+      - 0.0.0.0:7480:7480
     expose:
       - ${CLUSTER_PORT}
       - 7480

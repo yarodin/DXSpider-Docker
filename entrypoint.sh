@@ -62,8 +62,8 @@ sed -i "/^#\$dbuser/s/^#*//g" ${SPIDER_INSTALL_DIR}/local/DXVars.pm
 sed -i "/^#\$dbpass/s/^#*//g" ${SPIDER_INSTALL_DIR}/local/DXVars.pm
 sed -i "/^#\$Internet::contest_host/s/'//g" ${SPIDER_INSTALL_DIR}/local/DXVars.pm
 
-sed -i "/^#/s\$reqreg/s/^#*//g" ${SPIDER_INSTALL_DIR}/local/DXVars.pm
-sed -i "/^#/s\$passwdreq/s/^#*//g" ${SPIDER_INSTALL_DIR}/local/DXVars.pm
+sed -i "/^#[[:space:]]*\$reqreg/s/^#*//g" ${SPIDER_INSTALL_DIR}/local/DXVars.pm
+sed -i "/^#[[:space:]]*\$passwdreq/s/^#*//g" ${SPIDER_INSTALL_DIR}/local/DXVars.pm
 
 # clean stale lock file
 [ -f ${SPIDER_INSTALL_DIR}/local/cluster.lck ] && rm -f ${SPIDER_INSTALL_DIR}/local/cluster.lck

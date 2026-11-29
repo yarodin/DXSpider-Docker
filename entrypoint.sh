@@ -42,13 +42,13 @@ sed -e "s/\(\$mycall[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_CALLSIGN}\";/" 
     -e "s/\(\#\$dbuser[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_DBUSER}\";/" \
     -e "s/\(\#\$dbpass[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_DBPASS}\";/" \
     -e "s/\(\$reg_enable[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_ENABLE}\";/" \
-    -e "s/\(\$reg_email_enable[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_ENABLE}\";/" \
-    -e "s/\(\$reg_email_smtp[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_SMTP}\";/" \
-    -e "s/\(\$reg_email_port[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_PORT}\";/" \
-    -e "s/\(\$reg_email_user[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_USER}\";/" \
-    -e "s/\(\$reg_email_pass[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_PASS}\";/" \
-    -e "s/\(\$reg_email_from[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_FROM}\";/" \
-    -e "s/\(\$reg_email_admin[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_ADMIN}\";/" \        
+  #  -e "s/\(\$reg_email_enable[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_ENABLE}\";/" \
+  #  -e "s/\(\$reg_email_smtp[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_SMTP}\";/" \
+  #  -e "s/\(\$reg_email_port[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_PORT}\";/" \
+  #  -e "s/\(\$reg_email_user[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_USER}\";/" \
+  #  -e "s/\(\$reg_email_pass[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_PASS}\";/" \
+  #  -e "s/\(\$reg_email_from[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_FROM}\";/" \
+  #  -e "s/\(\$reg_email_admin[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_REG_EMAIL_ADMIN}\";/" \        
    < ${SPIDER_INSTALL_DIR}/perl/DXVars.pm.issue > ${SPIDER_INSTALL_DIR}/local/DXVars.pm
 
 # $root => SPIDER_INSTALL_DIR

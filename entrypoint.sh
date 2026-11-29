@@ -72,7 +72,7 @@ export DXS_PORT=27754
 export HTTP_HOST=0.0.0.0
 export HTTP_PORT=7480
 export DXWEB_SCHEME=http
-export MOJO_REVERSE_PROXY=0
+export MOJO_REVERSE_PROXY=1
 cd ${SPIDER_INSTALL_DIR}/dxweb && \
 ./start.pl &
 

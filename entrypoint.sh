@@ -27,6 +27,9 @@ CLUSTER_LOCATOR=$(echo ${CLUSTER_LOCATOR} | tr '[a-z]' '[A-Z]')
 # escape e-mail addresses to avoid Perl warnings
 CLUSTER_SYSOP_EMAIL=$(echo ${CLUSTER_SYSOP_EMAIL} | sed 's/\@/\\\\@/g')
 CLUSTER_SYSOP_BBS_ADDRESS=$(echo ${CLUSTER_SYSOP_BBS_ADDRESS} | sed 's/\@/\\\\@/g')
+CLUSTER_REG_EMAIL_USER=$(echo ${CLUSTER_REG_EMAIL_USER} | sed 's/\@/\\\\@/g')
+CLUSTER_REG_EMAIL_FROM=$(echo ${CLUSTER_REG_EMAIL_FROM} | sed 's/\@/\\\\@/g')
+CLUSTER_REG_EMAIL_ADMIN=$(echo ${CLUSTER_REG_EMAIL_ADMIN} | sed 's/\@/\\\\@/g')
 
 [ ! -f  ${SPIDER_INSTALL_DIR}/local/DXVars.pm -o "${OVERWRITE_CONFIG}" = "yes" ] && \
 sed -e "s/\(\$mycall[[:space:]]*=[[:space:]]*\).*$/\1\"${CLUSTER_CALLSIGN}\";/" \

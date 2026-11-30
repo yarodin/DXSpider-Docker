@@ -102,9 +102,6 @@ COPY startup ${SPIDER_INSTALL_DIR}/scripts
 # Copy user_default script
 COPY user_default ${SPIDER_INSTALL_DIR}/scripts
 
-# Copy .pl utilites
-COPY ./local_cmd ${SPIDER_INSTALL_DIR}/local_cmd/
-
 # Copy crontab
 COPY crontab ${SPIDER_INSTALL_DIR}/local_cmd
 

@@ -53,7 +53,7 @@ services:
       - /srv/docker/dxspider/crontab:/spider/local_cmd/crontab:rw
       - /srv/docker/dxspider/connect:/spider/connect:rw
       - /srv/docker/dxspider/local_data:/spider/local_data:rw
-      - /srv/docker/dxspider/cmd:/spider/cmd:rw
+    #  - /srv/docker/dxspider/cmd:/spider/cmd:rw
       - /srv/docker/dxspider/msg:/spider/msg:rw  
     ports:
       - 0.0.0.0:${CLUSTER_PORT}:${CLUSTER_PORT}
